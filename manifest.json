@@ -1,0 +1,292 @@
+{
+  "name": "design-portfolio-assets",
+  "generated": "2026-12-26 Asia/Seoul",
+  "file_count": 27,
+  "total_bytes": 1823475,
+  "notes": [
+    "Raster images converted to WebP (quality 90), max width 1400px.",
+    "SVGs copied unchanged; all parse as <svg> with viewBox and contain no external references.",
+    "LINE Pack #1 sheet excluded: its baked-in header still shows the retired pre-rename character name."
+  ],
+  "files": [
+    {
+      "path": "assets/svg-pack/cf_svg_bundle_cover_1200x800.webp",
+      "category": "svg-pack",
+      "title": "Pure Vector SVG Cut-Files & Patterns — Bundle Cover (30 Designs)",
+      "width": 1200,
+      "height": 800,
+      "bytes": 72786,
+      "format": "webp",
+      "source": "/workspace/creative-fabrica-pack1/cover_1200x800.png"
+    },
+    {
+      "path": "assets/svg-pack/cf_svg_bundle_preview_sheet.webp",
+      "category": "svg-pack",
+      "title": "Pure Vector SVG Cut-Files & Patterns — 30-Design Preview Sheet",
+      "width": 1400,
+      "height": 1225,
+      "bytes": 219762,
+      "format": "webp",
+      "source": "/workspace/creative-fabrica-pack1/preview_sheet.png"
+    },
+    {
+      "path": "assets/svg-pack/01_circular_laurel_wreath.svg",
+      "category": "svg-pack",
+      "title": "SVG #01 — Circular Laurel Wreath",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 34065,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/01_circular_laurel_wreath.svg"
+    },
+    {
+      "path": "assets/svg-pack/06_arched_wedding_frame.svg",
+      "category": "svg-pack",
+      "title": "SVG #06 — Arched Wedding Frame",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 45751,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/06_arched_wedding_frame.svg"
+    },
+    {
+      "path": "assets/svg-pack/09_twelve_petal_sacred_lotus_mandala.svg",
+      "category": "svg-pack",
+      "title": "SVG #09 — Twelve Petal Sacred Lotus Mandala",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 102866,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/09_twelve_petal_sacred_lotus_mandala.svg"
+    },
+    {
+      "path": "assets/svg-pack/13_celestial_moon_and_star_mandala.svg",
+      "category": "svg-pack",
+      "title": "SVG #13 — Celestial Moon And Star Mandala",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 53511,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/13_celestial_moon_and_star_mandala.svg"
+    },
+    {
+      "path": "assets/svg-pack/17_eucalyptus_branch_sprig.svg",
+      "category": "svg-pack",
+      "title": "SVG #17 — Eucalyptus Branch Sprig",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 22238,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/17_eucalyptus_branch_sprig.svg"
+    },
+    {
+      "path": "assets/svg-pack/21_crescent_moon_hanging_stars.svg",
+      "category": "svg-pack",
+      "title": "SVG #21 — Crescent Moon Hanging Stars",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 5836,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/21_crescent_moon_hanging_stars.svg"
+    },
+    {
+      "path": "assets/svg-pack/24_art_deco_geometric_fan_emblem.svg",
+      "category": "svg-pack",
+      "title": "SVG #24 — Art Deco Geometric Fan Emblem",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 12905,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/24_art_deco_geometric_fan_emblem.svg"
+    },
+    {
+      "path": "assets/svg-pack/27_symmetrical_ornamental_divider_set.svg",
+      "category": "svg-pack",
+      "title": "SVG #27 — Symmetrical Ornamental Divider Set",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 16192,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/27_symmetrical_ornamental_divider_set.svg"
+    },
+    {
+      "path": "assets/svg-pack/30_seamless_geometric_art_deco_tile.svg",
+      "category": "svg-pack",
+      "title": "SVG #30 — Seamless Geometric Art Deco Tile",
+      "width": 1000,
+      "height": 1000,
+      "viewBox": "0 0 1000 1000",
+      "bytes": 18041,
+      "format": "svg",
+      "source": "/workspace/creative-fabrica-pack1/svg/30_seamless_geometric_art_deco_tile.svg"
+    },
+    {
+      "path": "assets/kdp/cf_kdp_150p_maze_easy.webp",
+      "category": "kdp",
+      "title": "KDP 150p Commercial Pack — Large-Print Maze (Easy)",
+      "width": 1275,
+      "height": 1650,
+      "bytes": 15004,
+      "format": "webp",
+      "source": "/workspace/creative-fabrica-kdp-pack1/qa_previews/p063_maze_easy.png"
+    },
+    {
+      "path": "assets/kdp/cf_kdp_150p_maze_solutions.webp",
+      "category": "kdp",
+      "title": "KDP 150p Commercial Pack — Maze Solutions",
+      "width": 1275,
+      "height": 1650,
+      "bytes": 38710,
+      "format": "webp",
+      "source": "/workspace/creative-fabrica-kdp-pack1/qa_previews/p135_solutions_maze.png"
+    },
+    {
+      "path": "assets/kdp/cf_kdp_150p_sudoku_easy.webp",
+      "category": "kdp",
+      "title": "KDP 150p Commercial Pack — Large-Print Sudoku (Easy)",
+      "width": 1275,
+      "height": 1650,
+      "bytes": 32296,
+      "format": "webp",
+      "source": "/workspace/creative-fabrica-kdp-pack1/qa_previews/p003_sudoku_easy.png"
+    },
+    {
+      "path": "assets/kdp/cf_kdp_150p_title_page.webp",
+      "category": "kdp",
+      "title": "KDP 150p Commercial Pack — Title Page (Large Print Sudoku & Mazes)",
+      "width": 1275,
+      "height": 1650,
+      "bytes": 44566,
+      "format": "webp",
+      "source": "/workspace/creative-fabrica-kdp-pack1/qa_previews/p001_title.png"
+    },
+    {
+      "path": "assets/kdp/kdp_vol1_cover_preview.webp",
+      "category": "kdp",
+      "title": "KDP Vol. 1 — Large Print Sudoku & Word Search Cover",
+      "width": 1400,
+      "height": 899,
+      "bytes": 80190,
+      "format": "webp",
+      "source": "/workspace/kdp-puzzle-book1/assets/kdp_cover_preview.png"
+    },
+    {
+      "path": "assets/kdp/kdp_vol2_cover_preview.webp",
+      "category": "kdp",
+      "title": "KDP Vol. 2 — Sudoku & Word Search Cover",
+      "width": 1400,
+      "height": 899,
+      "bytes": 76794,
+      "format": "webp",
+      "source": "/workspace/kdp-puzzle-book2/assets/kdp_cover_preview.png"
+    },
+    {
+      "path": "assets/kdp/kdp_vol3_cover_full.webp",
+      "category": "kdp",
+      "title": "KDP Vol. 3 — Sudoku & Mazes Full Cover",
+      "width": 1400,
+      "height": 899,
+      "bytes": 64554,
+      "format": "webp",
+      "source": "/workspace/kdp-puzzle-book3-mazes/qa_previews/cover_full.png"
+    },
+    {
+      "path": "assets/kdp/kdp_vol3_maze_easy.webp",
+      "category": "kdp",
+      "title": "KDP Vol. 3 — Maze (Easy)",
+      "width": 1275,
+      "height": 1650,
+      "bytes": 15268,
+      "format": "webp",
+      "source": "/workspace/kdp-puzzle-book3-mazes/qa_previews/p053_maze_easy.png"
+    },
+    {
+      "path": "assets/kdp/kdp_vol3_maze_hard.webp",
+      "category": "kdp",
+      "title": "KDP Vol. 3 — Maze (Hard)",
+      "width": 1275,
+      "height": 1650,
+      "bytes": 25054,
+      "format": "webp",
+      "source": "/workspace/kdp-puzzle-book3-mazes/qa_previews/p088_maze_hard.png"
+    },
+    {
+      "path": "assets/stickers/line_pack2_kelbuoy_contact_sheet.webp",
+      "category": "stickers",
+      "title": "LINE Sticker Pack #2 — Kelbuoy Contact Sheet",
+      "width": 1400,
+      "height": 700,
+      "bytes": 157630,
+      "format": "webp",
+      "source": "/workspace/line-sticker-pack2/QA_CONTACT_SHEET.png"
+    },
+    {
+      "path": "assets/stickers/line_pack3_zolvetti_preview_sheet.webp",
+      "category": "stickers",
+      "title": "LINE Sticker Pack #3 — Zolvetti Preview Sheet",
+      "width": 1400,
+      "height": 696,
+      "bytes": 178752,
+      "format": "webp",
+      "source": "/workspace/line-sticker-pack3/preview_sheet.png"
+    },
+    {
+      "path": "assets/stickers/line_pack4_yulvessa_preview_sheet.webp",
+      "category": "stickers",
+      "title": "LINE Sticker Pack #4 — Yulvessa Preview Sheet",
+      "width": 1400,
+      "height": 700,
+      "bytes": 153284,
+      "format": "webp",
+      "source": "/workspace/line-sticker-pack4/preview_sheet.png"
+    },
+    {
+      "path": "assets/stickers/line_pack5_tannori_preview_sheet.webp",
+      "category": "stickers",
+      "title": "LINE Sticker Pack #5 — Tannori Preview Sheet",
+      "width": 1400,
+      "height": 721,
+      "bytes": 149814,
+      "format": "webp",
+      "source": "/workspace/line-sticker-pack5/preview_sheet.png"
+    },
+    {
+      "path": "assets/templates/gumroad_budget2027_en_cover.webp",
+      "category": "templates",
+      "title": "Gumroad — 2027 Personal Annual Budget Planner (EN Cover)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 53232,
+      "format": "webp",
+      "source": "/workspace/gumroad-2027-budget/assets/budget2027_en_cover_1280x720.png"
+    },
+    {
+      "path": "assets/templates/gumroad_freelancer2027_en_cover.webp",
+      "category": "templates",
+      "title": "Gumroad — 2027 Freelancer Tax & Profit Tracker (EN Cover)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 64650,
+      "format": "webp",
+      "source": "/workspace/gumroad-2027-freelancer/assets/freelancer2027_en_cover_1280x720.png"
+    },
+    {
+      "path": "assets/templates/gumroad_okr2027_paid_en_cover.webp",
+      "category": "templates",
+      "title": "Gumroad — 2027 Goal, OKR & Habit Execution OS (EN Cover)",
+      "width": 1280,
+      "height": 720,
+      "bytes": 69724,
+      "format": "webp",
+      "source": "/workspace/gumroad-2027-goal-okr-os/assets/okr2027_paid_en_cover_1280x720.png"
+    }
+  ]
+}
