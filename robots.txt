@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jinkimshcn.github.io/design-portfolio/sitemap.xml
