@@ -184,7 +184,7 @@
       "title": "KDP Vol. 2 — Sudoku & Word Search Cover",
       "width": 1400,
       "height": 899,
-      "bytes": 76794,
+      "bytes": 73010,
       "format": "webp",
       "source": "/workspace/kdp-puzzle-book2/assets/kdp_cover_preview.png"
     },
@@ -194,7 +194,7 @@
       "title": "KDP Vol. 3 — Sudoku & Mazes Full Cover",
       "width": 1400,
       "height": 899,
-      "bytes": 64554,
+      "bytes": 60472,
       "format": "webp",
       "source": "/workspace/kdp-puzzle-book3-mazes/qa_previews/cover_full.png"
     },
