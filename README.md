@@ -1,12 +1,11 @@
-# Jin Kim — Creative Fabrica Designer Portfolio
+# Design Portfolio — Creative Fabrica Designer Portfolio
 
 Static portfolio for GitHub Pages:
 
 https://jinkimshcn.github.io/design-portfolio/
 
-Designer: Jin Kim (Kyeonghwan Kim)  
-Contact / Ownership Verification: jinkimshcn@gmail.com  
-Official Store: https://jinkim6.gumroad.com
+Design Portfolio  
+Contact / Ownership Verification: https://github.com/jinkimshcn
 
 The site is self-contained HTML, CSS, and vanilla JavaScript. Asset titles and dimensions come from `manifest.json`.
 
